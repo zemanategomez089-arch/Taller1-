@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef5ef;
+    color: #222;
+    padding: 20px;
+}
+
+.encabezado {
+    text-align: center;
+    background-color: #00594e;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.encabezado h1 {
+    margin-bottom: 10px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    border-left: 6px solid #39a900;
+}
+
+.tarjeta h2 {
+    color: #00594e;
+    margin-bottom: 18px;
+}
+
+.boton {
+    background-color: #39a900;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #267800;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 7px;
+}
+
+input:focus {
+    outline: 2px solid #39a900;
+}
+
+#salida-tecla,
+#mensaje-formulario {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#contenedor-burbujeo {
+    background-color: #e3f2fd;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#registro-burbujeo {
+    background-color: #222;
+    color: #9cdcfe;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 7px;
+    min-height: 80px;
+    white-space: pre-wrap;
+}
+
+#contenedor-recuadros {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.recuadro {
+    height: 80px;
+    background-color: #dcdcdc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.recuadro:hover {
+    transform: scale(1.04);
+}
+
+#lista-tareas {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+.tarea {
+    background-color: #e8f5e9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.tarea:hover {
+    background-color: #c8e6c9;
+}
